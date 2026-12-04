@@ -1,16 +1,16 @@
 {
- "checked": "2026-11-22",
+ "checked": "2026-12-04",
  "sources": {
   "fhfa": {
    "bytes": 17160123,
    "changed": "2026-11-10",
-   "checked": "2026-11-22",
+   "checked": "2026-12-04",
    "etag": "fba2bd6bb6a6fa997e71e13ae050e982efa3a64a6ab06038474e0ed29318f56f",
    "failures": 0,
    "first_year": "2012",
    "label": "FHFA residential land prices",
    "last_modified": "Mon, 05 Aug 2024 17:34:18 GMT",
-   "last_ok": "2026-11-22",
+   "last_ok": "2026-12-04",
    "latest_year": "2022",
    "message": "",
    "note": "extracted from a local file",
@@ -31,15 +31,15 @@
    "version": "Version 4.0 (June, 2024)"
   },
   "usda": {
-   "bytes": 584652415,
+   "bytes": 585405034,
    "changed": "2026-11-10",
-   "checked": "2026-11-22",
-   "etag": "22d9167f-660c4e328cbee",
+   "checked": "2026-12-04",
+   "etag": "22e4926a-661b64934c438",
    "failures": 0,
-   "file_date": "2026-11-21",
+   "file_date": "2026-12-03",
    "label": "USDA NASS Quick Stats",
-   "last_modified": "Sat, 21 Nov 2026 08:10:01 GMT",
-   "last_ok": "2026-11-22",
+   "last_modified": "Thu, 03 Dec 2026 08:10:00 GMT",
+   "last_ok": "2026-12-04",
    "latest_census_year": "2022",
    "latest_rent_year": "2026",
    "latest_survey_year": "2026",
@@ -60,7 +60,7 @@
     "usda_state_cash_rent.csv": "137b65faf7ce7f68597e19e5f8b0899e251ba1bcbcd5be1f644920f6bc2facb0",
     "usda_state_land_value.csv": "916d4f7fe9fd7977509ab320276d3194268cc4fe325abcb5957e5f65396dbb10"
    },
-   "url": "https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261121.txt.gz"
+   "url": "https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261203.txt.gz"
   }
  }
 }
